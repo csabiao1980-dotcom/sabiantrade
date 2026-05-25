@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- Background red rounded square -->
+  <rect width="48" height="48" rx="10" ry="10" fill="#D41B1B"/>
+
+  <!-- Leaf decoration (simplified for small size) -->
+  <g transform="translate(28, 13)" fill="white" opacity="0.9">
+    <path d="M-2,0 Q-4,-4 -1,-7 Q0,-3 -2,0Z" transform="rotate(-15)"/>
+    <path d="M2,0 Q4,-4 1,-7 Q0,-3 2,0Z" transform="rotate(15)"/>
+  </g>
+
+  <!-- "S" letter in white script style -->
+  <text
+    x="24"
+    y="34"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="26"
+    font-style="italic"
+    font-weight="400"
+    fill="white"
+  >S</text>
+
+  <!-- Decorative underline -->
+  <line x1="10" y1="38" x2="38" y2="38" stroke="white" stroke-width="1" stroke-linecap="round" opacity="0.7"/>
+</svg>
